@@ -1,6 +1,10 @@
 # Binary Sexism Detection
 
-Shared planning checklist for the CSC 380 EDOS Task A project. Each stage has two unassigned to-dos so both teammates can contribute. Record your choices and reasons in the [notebook](final_project.ipynb) before development.
+For the CSC380 Fall 2026 class at UA, we are tasked to complete task A from the EDOS project to address the rising issues we deal with sexism. Read the jupyter notebook for more details! This README outlines the division of labor by breaking down the following workflow into subtasks. Further planning must be done to decide what are the best options to complete the substasks given the scope in the notebook.
+
+The plan doesn't go over implementation but outlines the planning that must be done to complete the assignment. Both teammates should work on each part of this project!
+
+## Workflow
 
 1. Data preprocessing
 2. Feature engineering
@@ -32,3 +36,4 @@ Shared planning checklist for the CSC 380 EDOS Task A project. Each stage has tw
 
 - [ ] Evaluate the locked combinations on the official test split. Report precision, recall, and F1 for both labels and the weighted average. Identify the best observed result and compare it with the assignment benchmark of **0.82 weighted F1**.
 - [ ] Decide how to explain errors. A confusion matrix shows error counts, while sample false positives and false negatives help explain what the models missed. Finish the five notebook summaries, document generative AI use, and check the notebook and PDF before submission.
+
