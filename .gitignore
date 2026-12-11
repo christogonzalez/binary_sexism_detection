@@ -1,0 +1,23 @@
+# Model checkpoints and Trainer output (hundreds of MB each; regenerate by running the notebook)
+roberta_edos/
+model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Saved embeddings (regenerable)
+*.npy
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS clutter
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Editor settings
+.vscode/
